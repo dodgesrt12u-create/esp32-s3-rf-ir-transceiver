@@ -3,7 +3,8 @@
 <this project is multi-protocol RF, IR, and GPS transceiver.it is fully educational purpose and i now started to work in easy eda pro in mobile in desktop site it was very challenging because I first time design and very small screen 1.47nch display today I add the esp32 S3,nr24l01,Cc1101,neo 6m gps module in schematic and started wiring.
 
 **Total time spent:3hours
-December 15, 2026: <placing the tactile and the power supply>
+
+## December 15, 2026: <placing the tactile and the power supply> ##
 
 <today I am came to home about. 7.30pm and started working.
 today I place the tactile buttons and the power supply headers. today I found that the footprint of module can be changed and completed the wiring>
