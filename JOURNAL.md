@@ -20,9 +20,9 @@ Total time spent: 1h
 
 ## December 17, 2026: <starting to build the real pcb>
 
-<as I finished the schematic page today I am started the pcb designing i watched the official easyeda tutorial because I am fresh beginner.pcb is also hard to design in mobile>
+<I finished the schematic page today I am started the pcb designing i watched the official easyeda tutorial because I am fresh beginner.pcb is also hard to design in mobile>
 
-<at least 1 picture of where you're currently at! the more the better>
+
 
 **Total time spent: 2h**
 
