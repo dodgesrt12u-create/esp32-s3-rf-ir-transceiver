@@ -28,8 +28,8 @@ Total time spent: 2h
 
 ## December 19, 2026: tracing the copper in PCB
 
-Today I found a very useful thing auto route 
-tracing the copper wire hand in phone desktop site is nightmare auto route helped me lot and finished my PCB work
+Today I found a tutorial to how to manually route
+tracing the copper wire hand in phone desktop site is nightmare. but I manage and completed all the PCB work and started the firmware work and completed
 
 Total time spent:4h
 
