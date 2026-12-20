@@ -1,3 +1,18 @@
+# ESP32-S3 RF, NFC & IR Transceiver Board
+
+## Description
+[I made this project for multi protocol wireless testing and many activities contains many modules especially the cheapest module that save the coordinates of the location. project is for educational purpose only]
+
+### Key Features
+- [instead of messy jumperwire i designed this PCB]
+- [I customised many pin configuration]
+
+
+
+
+
+
+
 ## Bill of Materials (BOM)
 
 ```text
