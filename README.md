@@ -32,10 +32,7 @@ NEO-6M GPS Module with EEPROM (U3),Part,1,3.042,3.042,https://robu.in/product/ne
 PN532 V3 NFC RFID Module (U4),Part,1,3.020,3.020,https://robu.in/product/pn532-nfc-rfid-read-write-module-v3-kit/,Robu.in,Grant,INR 279.00
 38kHz Digital IR Receiver Module (U5),Part,1,0.531,0.531,https://robu.in/product/infrared-receiver-module-arduino/,Robu.in,Grant,INR 49.00
 Custom 2-Layer PCB Fabrication (5pcs),PCB,1,6.90,6.90,https://jlcpcb.com/,JLCPCB,Grant,PCB board
-PCB Engineering Fee,Tax or fee,1,4.00,4.00,https://jlcpcb.com/,JLCPCB,Grant,Engineering fee
-JLCPCB International Shipping (UPS Worldwide Express),Shipping,1,9.60,9.60,https://jlcpcb.com/,JLCPCB,Grant,Shipping estimate
-Total,,,,72.53,,,,
-
+PCB Engineering Fee,Tax or fee,1,4.00,4
 
 
 ## schematic
