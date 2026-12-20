@@ -30,9 +30,25 @@
 ├─────┼─────┼─────────────────────────────┼────────────────────┼────────────────────┼─────────────┼─────────────┤
 │ 13  │ 1   │ NEO-6M-0-001 GPS Module     │ U3                 │ HDR-TH_4P-P2.54    │ -           │ 11782       │
 ├─────┼─────┼─────────────────────────────┼────────────────────┼────────────────────┼─────────────┼─────────────┤
-│ 14  │ 1   │ 4-Pin Male Header (1x4P)    │ U4                 │ HDR-TH_1X4P        │ C9900236824 │ 470829      │
+│ 14  │ 1   │ PN532 NFC Module (4-Pin)    │ U4                 │ HDR-TH_1X4P        │ C9900236824 │ 699611      │
 ├─────┼─────┼─────────────────────────────┼────────────────────┼────────────────────┼─────────────┼─────────────┤
 │ 15  │ 1   │ KY-022 IR Receiver Module   │ U5                 │ HDR-M-2.54_1X3     │ -           │ 44258       │
 └─────┴─────┴─────────────────────────────┴────────────────────┴────────────────────┴─────────────┴─────────────┘
 ```
 
+### Component Sourcing Links (Robu.in)
+* **Item 1 & 3 (`C1`, `C4`):** [100nF 1206 SMD Ceramic Capacitor (SKU: 596586)](https://robu.in)
+* **Item 2 (`C2`, `C3`):** [10uF 50V 1206 SMD Capacitor (SKU: 1090076)](https://robu.in)
+* **Item 4 (`CC1`):** [EBYTE E07-M1101D-SMA CC1101 433MHz Module (SKU: R207795)](https://robu.in)
+* **Item 5 (`D1`):** 38kHz IR Transmitter Sensor Module (SKU: 766353)
+* **Item 6 (`DIS1`):** [2.54mm 1x40 Pin Female Single Row Header Strip (SKU: 555698)](https://robu.in)
+* **Item 7 (`J5V`, `JBAT`):** [1x40 Pin 2.54mm Male Berg Strip Connector (SKU: 470829)](https://robu.in)
+* **Item 8 (`P1`):** [Micro SD Card Reader Module (SKU: 11566)](https://robu.in)
+* **Item 9 (`R1`–`R5`):** [10kΩ 1/4W 1206 SMD Resistor (SKU: 662903)](https://robu.in)
+* **Item 10 (`SW1`–`SW5`):** [6x6x5mm Tactile Push Button Switch (SKU: 615295)](https://robu.in)
+* **Item 11 (`U1`):** [Espressif ESP32-S3-DevKitC-1-N8R8 Development Board (SKU: R186282)](https://robu.in)
+* **Item 12 (`U2`):** [2.4GHz NRF24L01+PA+LNA SMA Wireless Transceiver (SKU: 18826)](https://robu.in)
+* **Item 13 (`U3`):** [NEO-6M GPS Module with EEPROM (SKU: 11782)](https://robu.in)
+* **Item 14 (`U4`):** [PN532 NFC RFID Reader Writer Module V3 (SKU: 699611)](https://robu.in)
+* **Item 15 (`U5`):** [Infrared IR Receiver Module (SKU: 44258)](https://robu.in)
+* 
