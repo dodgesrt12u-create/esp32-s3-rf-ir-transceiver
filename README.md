@@ -16,27 +16,25 @@
 ## Bill of Materials (BOM)
 
 
-
-| Designator | Qty | Component / Module | Part Number / Value | Vendor | Unit Price (USD) | Total (USD) |
-| :--- | :---: | :--- | :--- | :--- | :---: | :---: |
-| `U1` | 1 | ESP32-S3 Dev Board + Headers | `ESP32-S3-DEVKITC-1-N8R8` | Robu.in | $20.91 | $20.91 |
-| `DIS1` | 1 | 1.47" SPI TFT Display + Header | `ST7789 172x320` | Robu.in | $13.52 | $13.52 |
-| `U3` | 1 | NEO-6M GPS Module + Header | `GY-NEO6MV2` | Robu.in | $3.13 | $3.13 |
-| `U4` | 1 | PN532 V3 NFC RFID Module + Header | `PN532 I2C` | Robu.in | $3.02 | $3.02 |
-| `CC1` | 1 | CC1101 Sub-GHz RF Module + Header | `CC1101` | Robu.in | $2.70 | $2.70 |
-| `U2` | 1 | nRF24L01+PA+LNA 2.4GHz Module + Header | `nRF24L01+PA+LNA` | Robu.in | $1.73 | $1.73 |
-| `JBAT`, `J5V` | 1 | 5V 3A Type-C Charger & Boost Module + Headers | `IP5310 (R260420)` | Robu.in | $1.42 | $1.42 |
-| `P1` | 1 | Catalex MicroSD Card Adapter + Header | `MicroSD SPI` | Robu.in | $0.40 | $0.40 |
-| `D1` | 1 | 3-Pin IR Transmitter Module + Header | `KY-005` | Robu.in | $0.31 | $0.31 |
-| `U5` | 1 | KY-022 IR Receiver Module + Header | `KY-022` | Robu.in | $0.31 | $0.31 |
-| `C2`, `C3` | 2 | 10µF 1206 Bulk Capacitor | `CL31A106KBHNNNE` | Robu.in | $0.03 | $0.06 |
-| `R1`–`R5` | 5 | 10kΩ 1% 1206 Resistor | `1206W4F1002T5E` | Robu.in | $0.01 | $0.05 |
-| `SW1`–`SW5` | 5 | 6x6mm 4-Pin Tactile Push Button | `TS665CJ` | Robu.in | $0.01 | $0.05 |
-| `C1`, `C4` | 2 | 100nF 1206 Decoupling Capacitor | `TCC1206X7R104K500DT` | Robu.in | $0.01 | $0.02 |
-| — | 1 | Custom 2-Layer PCB Fabrication (5 pcs) | `FR-4 1.6mm` | JLCPCB | $2.00 | $2.00 |
-| — | 1 | International Shipping (JLCPCB) | `Global Standard` | JLCPCB | $8.00 | $8.00 |
-| **Total** | | | | | | **$57.63** |
-
+Part,Type,Quantity,Unit price (USD),Line total (USD),Link,Vendor,Funding,Notes
+100nF 1206 Decoupling Capacitor (C1 C4),Part,2,0.016,0.032,https://robu.in/product/1206b104k500nt-fh-50v-100nf-x7r-1206-multilayer-ceramic-capacitors-mlcc-smd-smt-rohs/,Robu.in,Grant,INR 1.45 each
+10uF 1206 Bulk Capacitor (C2 C3),Part,2,0.108,0.216,https://robu.in/product/1206b106k160nt-fh-16v-10uf-x7r-1206-multilayer-ceramic-capacitors-mlcc-smd-smt-rohs/,Robu.in,Grant,INR 10.00 each
+CC1101 433MHz RF Transceiver Module + SMA Antenna (CC1),Part,1,6.249,6.249,https://www.flyrobo.in/cc1101-sma-antenna-wireless-transceiver-module,Flyrobo,Grant,INR 577.00
+38kHz IR Transmitter Module (D1),Part,1,0.639,0.639,https://robu.in/product-category/rf-transmitter-and-receivers/,Robu.in,Grant,INR 59.00
+Waveshare 1.47-inch ST7789 SPI TFT Display (DIS1),Part,1,13.52,13.52,https://robu.in/product/waveshare-1-47inch-lcd-display-module-rounded-corners-172x320-resolution-spi-interface/,Robu.in,Grant,INR 1249.00
+IP5310 5V 3A Type-C Charger and Boost Module (J5V JBAT),Part,1,1.418,1.418,https://robu.in/product/ip5310-5v-3a-boost-power-module/,Robu.in,Grant,INR 131.00
+Catalex MicroSD Card Adapter Module + 1x6 Header (P1),Part,1,0.401,0.401,https://robu.in/product/micro-sd-card-module/,Robu.in,Grant,INR 37.00
+10kOhm 1% 1206 Resistor (R1-R5),Part,5,0.0054,0.027,https://robu.in/product/yageo-10k-ohm-1-4w-1206-surface-mount-chip-resistor-pack-of-50/,Robu.in,Grant,INR 0.50 each
+6x6x5mm 4-Pin Tactile Push Button Switch (SW1-SW5),Part,5,0.0141,0.0705,https://robu.in/product/6x6x5mm-tactile-push-button-switch-pack-of-20/,Robu.in,Grant,INR 1.30 each
+ESP32-S3-DevKitC-1-N8R8 Development Board + Headers (U1),Part,1,20.91,20.91,https://robu.in/product/espressif-esp32-s3-devkitc-1-n8r8-development-board/,Robu.in,Grant,INR 1931.00
+NRF24L01+PA+LNA 2.4GHz Wireless Module + SMA Antenna (U2),Part,1,1.959,1.959,https://www.flyrobo.in/2.4ghz-nrf24l01-pa-lna-sma-wireless-transceiver-antenna,Flyrobo,Grant,INR 181.00
+NEO-6M GPS Module with EEPROM (U3),Part,1,3.042,3.042,https://robu.in/product/neo-6m-gps-module-with-eprom-normal-quality/,Robu.in,Grant,INR 281.00
+PN532 V3 NFC RFID Module (U4),Part,1,3.020,3.020,https://robu.in/product/pn532-nfc-rfid-read-write-module-v3-kit/,Robu.in,Grant,INR 279.00
+38kHz Digital IR Receiver Module (U5),Part,1,0.531,0.531,https://robu.in/product/infrared-receiver-module-arduino/,Robu.in,Grant,INR 49.00
+Custom 2-Layer PCB Fabrication (5pcs),PCB,1,6.90,6.90,https://jlcpcb.com/,JLCPCB,Grant,PCB board
+PCB Engineering Fee,Tax or fee,1,4.00,4.00,https://jlcpcb.com/,JLCPCB,Grant,Engineering fee
+JLCPCB International Shipping (UPS Worldwide Express),Shipping,1,9.60,9.60,https://jlcpcb.com/,JLCPCB,Grant,Shipping estimate
+Total,,,,72.53,,,,
 
 
 
