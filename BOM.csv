@@ -1,15 +1,18 @@
-Part,Type,Qty,Unit Price,Link
-100nF 1206 Decoupling Capacitor (C1 C4) - TCC1206X7R104K500DT,Part,2,0,https://robu.in
-10uF 1206 Bulk Capacitor (C2 C3) - CL31A106KBHNNNE,Part,2,0,https://robu.in
-CC1101 Sub-GHz RF Transceiver Module + Header (CC1),Part,1,0,https://robu.in
-3-Pin IR Transmitter Module + 1x3 Header (D1) - KY-005,Part,1,0,https://robu.in
-1.47" ST7789 SPI TFT Display + 1x8 Header (DIS1),Part,1,0,https://robu.in
-IP5310 5V 3A Type-C Charger & Boost Module + 2x 1x2 Headers (J5V JBAT) - R260420,Part,1,0,https://robu.in
-Catalex MicroSD Card Adapter Module + 1x6 Header (P1),Part,1,0,https://robu.in
-10kΩ 1% 1/4W 1206 Pull-Up Resistor (R1-R5) - 1206W4F1002T5E,Part,5,0,https://robu.in
-6x6mm 4-Pin Tactile Push Button Switch (SW1-SW5) - TS665CJ,Part,5,0,https://robu.in
-ESP32-S3-DevKitC-1-N8R8 Dev Board + 2x 1x22 Headers (U1),Part,1,0,https://robu.in
-nRF24L01+PA+LNA 2.4GHz Wireless Module + 2x4 Header (U2),Part,1,0,https://robu.in
-NEO-6M GPS Module (4-Pin) + 1x4 Header (U3) - GY-NEO6MV2,Part,1,0,https://robu.in
-PN532 V3 NFC RFID Module (I2C) + 1x4 Header (U4),Part,1,0,https://robu.in
-KY-022 IR Receiver Module + 1x3 Header (U5),Part,1,0,https://robu.in
+Part,Type,Quantity,Unit price (USD),Line total (USD),Link,Vendor,Funding,Notes
+100nF 1206 Decoupling Capacitor (C1 C4) - TCC1206X7R104K500DT,Part,2,0.01,0.02,https://robu.in 1.07 each
+10uF 1206 Bulk Capacitor (C2 C3) - CL31A106KBHNNNE,Part,2,0.03,0.06,https://robu.in 2.76 each
+CC1101 Sub-GHz RF Transceiver Module + Header (CC1),Part,1,2.70,2.70,https://robu.in 249.00
+3-Pin IR Transmitter Module + 1x3 Header (D1) - KY-005,Part,1,0.31,0.31,https://robu.in 29.00
+"1.47"" ST7789 SPI TFT Display + 1x8 Header (DIS1)",Part,1,13.52,13.52,https://robu.in 1249.00
+IP5310 5V 3A Type-C Charger & Boost Module + 2x 1x2 Headers (J5V JBAT) - R260420,Part,1,1.42,1.42,https://robu.in 131.00
+Catalex MicroSD Card Adapter Module + 1x6 Header (P1),Part,1,0.40,0.40,https://robu.in 37.00
+10kΩ 1% 1/4W 1206 Pull-Up Resistor (R1-R5) - 1206W4F1002T5E,Part,5,0.01,0.05,https://robu.in 0.70 each
+6x6mm 4-Pin Tactile Push Button Switch (SW1-SW5) - TS665CJ,Part,5,0.01,0.05,https://robu.in 1.30 each
+ESP32-S3-DevKitC-1-N8R8 Dev Board + 2x 1x22 Headers (U1),Part,1,20.91,20.91,https://robu.in 1931.00
+nRF24L01+PA+LNA 2.4GHz Wireless Module + 2x4 Header (U2),Part,1,1.73,1.73,https://robu.in 160.00
+NEO-6M GPS Module (4-Pin) + 1x4 Header (U3) - GY-NEO6MV2,Part,1,3.13,3.13,https://robu.in 289.00
+PN532 V3 NFC RFID Module (I2C) + 1x4 Header (U4),Part,1,3.02,3.02,https://robu.in 279.00
+KY-022 IR Receiver Module + 1x3 Header (U5),Part,1,0.31,0.31,https://robu.in 29.00
+Custom 2-Layer PCB Fabrication (5pcs),PCB,1,2.00,2.00,https://jlcpcb.com,JLCPCB,Grant,Custom ESP32-S3 RF/IR PCB
+JLCPCB International Shipping (Global Standard Direct Line),Shipping,1,8.00,8.00,https://jlcpcb.com,JLCPCB,Grant,Robu.in has free shipping over INR 499
+Total,,,,57.63,,,,
