@@ -52,3 +52,17 @@
 * **Item 14 (`U4`):** [PN532 NFC RFID Reader Writer Module V3 (SKU: 699611)](https://robu.in)
 * **Item 15 (`U5`):** [Infrared IR Receiver Module (SKU: 44258)](https://robu.in)
 * 
+
+
+
+
+
+
+
+
+
+
+
+![Schematic Diagram](schematic.svg)
+
+
