@@ -66,6 +66,7 @@
 ![Schematic Diagram](schematic.svg)
 
 ## PCB
-(pCB.png)
+![PCB Layout](pcb.png)
+
 
 
