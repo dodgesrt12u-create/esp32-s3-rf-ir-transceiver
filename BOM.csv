@@ -1,16 +1,15 @@
-No.,Quantity,Comment,Designator,Footprint,Value,Manufacturer Part,Manufacturer,Supplier Part,Supplier
-1,2,100nF 1206 Decoupling Capacitor,"C1,C4",C1206,100nF,TCC1206X7R104K500DT,CCTC,C309030,Robu.in / LCSC
-2,2,10uF 1206 Bulk Capacitor,"C2,C3",C1206,10uF,CL31A106KBHNNNE,SAMSUNG,C13585,Robu.in / LCSC
-3,1,CC1101 Sub-GHz RF Transceiver Module + Header,CC1,CC1101-FOOTPRINT,CC1101,CC1101-433MHz,,Robu.in,Robu.in
-4,1,3-Pin IR Transmitter Module + 1x3 Header,D1,HDR-M-2.54_1X3,IR transmitter,KY-005 / IR-TX,,Robu.in,Robu.in
-5,1,1.47" ST7789 SPI TFT Display (6-pin on 1x8 Header),DIS1,HDR-TH_8P-P2.54-H-F-W10.0-N,ST7789 TFT,PM254-1-08-W-8.5,HCTL,C2897390,Robu.in / LCSC
-6,1,IP5310 5V 3A Type-C Charger & Boost Module + 2x 1x2 Headers,"J5V,JBAT",HDR-TH_2P-P2.54_HTSW-102-24-T-S,IP5310 5V,IP5310-R260420,,R260420,Robu.in
-7,1,Catalex MicroSD Card Adapter Module + 1x6 Header,P1,HDR-M-2.54_1X6,MicroSD SPI,Catalex-MicroSD,,Robu.in,Robu.in
-8,5,10kΩ 1% 1/4W 1206 Pull-Up Resistor,"R1,R2,R3,R4,R5",R1206,10kΩ,1206W4F1002T5E,UNI-ROYAL,C17902,Robu.in / LCSC
-9,5,6x6mm 4-Pin Tactile Push Button Switch,"SW1,SW2,SW3,SW4,SW5",SW-TH_4P-L6.0-W6.0-P4.50-LS6.5,TS665CJ,TS665CJ,SHOU HAN,C393938,Robu.in / LCSC
-10,1,ESP32-S3-DevKitC-1-N8R8 Dev Board + 2x 1x22 Headers,U1,CONN-TH_ESP32-S3-DEVKITC-1U-N8,ESP32-S3-N8R8,ESP32-S3-DEVKITC-1-N8R8,ESPRESSIF,C20541519,Robu.in / Evelta
-11,1,nRF24L01+PA+LNA 2.4GHz Wireless Module + 2x4 Header,U2,COMM-TH_L41.0-W15.5-P2.54_NRF24L01,nRF24L01+PA+LNA,nRF24L01+PA+LNA,,C9900187674,Robu.in
-12,1,NEO-6M GPS Module (4-Pin) + 1x4 Header,U3,HDR-TH_4P-P2.54-V-M-A,NEO-6M-0-001,GY-NEO6MV2,,Robu.in,Robu.in
-13,1,PN532 V3 NFC RFID Module (I2C) + 1x4 Header,U4,HDR-TH_HDR-M_2.54_1X4P,PN532 V3,PN532-NFC-V3,,C9900236824,Robu.in
-14,1,KY-022 IR Receiver Module + 1x3 Header,U5,HDR-M-2.54_1X3,KY-022,KY-022-IR-RX,,Robu.in,Robu.in
-  
+Part,Type,Qty,Unit Price,Link
+100nF 1206 Decoupling Capacitor (C1 C4) - TCC1206X7R104K500DT,Part,2,0,https://robu.in
+10uF 1206 Bulk Capacitor (C2 C3) - CL31A106KBHNNNE,Part,2,0,https://robu.in
+CC1101 Sub-GHz RF Transceiver Module + Header (CC1),Part,1,0,https://robu.in
+3-Pin IR Transmitter Module + 1x3 Header (D1) - KY-005,Part,1,0,https://robu.in
+1.47" ST7789 SPI TFT Display + 1x8 Header (DIS1),Part,1,0,https://robu.in
+IP5310 5V 3A Type-C Charger & Boost Module + 2x 1x2 Headers (J5V JBAT) - R260420,Part,1,0,https://robu.in
+Catalex MicroSD Card Adapter Module + 1x6 Header (P1),Part,1,0,https://robu.in
+10kΩ 1% 1/4W 1206 Pull-Up Resistor (R1-R5) - 1206W4F1002T5E,Part,5,0,https://robu.in
+6x6mm 4-Pin Tactile Push Button Switch (SW1-SW5) - TS665CJ,Part,5,0,https://robu.in
+ESP32-S3-DevKitC-1-N8R8 Dev Board + 2x 1x22 Headers (U1),Part,1,0,https://robu.in
+nRF24L01+PA+LNA 2.4GHz Wireless Module + 2x4 Header (U2),Part,1,0,https://robu.in
+NEO-6M GPS Module (4-Pin) + 1x4 Header (U3) - GY-NEO6MV2,Part,1,0,https://robu.in
+PN532 V3 NFC RFID Module (I2C) + 1x4 Header (U4),Part,1,0,https://robu.in
+KY-022 IR Receiver Module + 1x3 Header (U5),Part,1,0,https://robu.in
