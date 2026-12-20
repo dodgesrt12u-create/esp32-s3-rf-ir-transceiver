@@ -15,61 +15,27 @@
 
 ## Bill of Materials (BOM)
 
-```text
-┌─────┬─────┬─────────────────────────────┬────────────────────┬────────────────────┬─────────────┬─────────────┐
-│ No. │ Qty │ Component / Value           │ Designators        │ Footprint          │ LCSC Part   │ Robu.in SKU │
-├─────┼─────┼─────────────────────────────┼────────────────────┼────────────────────┼─────────────┼─────────────┤
-│ 1   │ 1   │ 100nF Capacitor (1206)      │ C1                 │ C1206              │ C5137468    │ 596586      │
-├─────┼─────┼─────────────────────────────┼────────────────────┼────────────────────┼─────────────┼─────────────┤
-│ 2   │ 2   │ 10uF Capacitor (1206)       │ C2, C3             │ C1206              │ C13585      │ 1090076     │
-├─────┼─────┼─────────────────────────────┼────────────────────┼────────────────────┼─────────────┼─────────────┤
-│ 3   │ 1   │ 100nF Capacitor (1206)      │ C4                 │ C1206              │ C309030     │ 596586      │
-├─────┼─────┼─────────────────────────────┼────────────────────┼────────────────────┼─────────────┼─────────────┤
-│ 4   │ 1   │ CC1101 Transceiver Module   │ CC1                │ CC1101-FOOTPRINT   │ -           │ R207795     │
-├─────┼─────┼─────────────────────────────┼────────────────────┼────────────────────┼─────────────┼─────────────┤
-│ 5   │ 1   │ IR Transmitter (3-Pin)      │ D1                 │ HDR-M-2.54_1X3     │ -           │ 766353      │
-├─────┼─────┼─────────────────────────────┼────────────────────┼────────────────────┼─────────────┼─────────────┤
-│ 6   │ 1   │ ExpNext Display (8-Pin)     │ DIS1               │ HDR-TH_8P-P2.54    │ C2897390    │ 555698      │
-├─────┼─────┼─────────────────────────────┼────────────────────┼────────────────────┼─────────────┼─────────────┤
-│ 7   │ 2   │ 2-Pin Power Header (5V/BAT) │ J5V, JBAT          │ HDR-TH_2P-P2.54    │ C6114582    │ 470829      │
-├─────┼─────┼─────────────────────────────┼────────────────────┼────────────────────┼─────────────┼─────────────┤
-│ 8   │ 1   │ CATALEX MicroSD Adapter     │ P1                 │ HDR-M-2.54_1X6     │ -           │ 11566       │
-├─────┼─────┼─────────────────────────────┼────────────────────┼────────────────────┼─────────────┼─────────────┤
-│ 9   │ 5   │ 10kΩ Resistor (1206)        │ R1, R2, R3, R4, R5 │ R1206              │ C17902      │ 662903      │
-├─────┼─────┼─────────────────────────────┼────────────────────┼────────────────────┼─────────────┼─────────────┤
-│ 10  │ 5   │ Tactile Push Button (6x6mm) │ SW1-SW5            │ SW-TH_4P-L6.0-W6.0 │ C393938     │ 615295      │
-├─────┼─────┼─────────────────────────────┼────────────────────┼────────────────────┼─────────────┼─────────────┤
-│ 11  │ 1   │ ESP32-S3-DEVKITC-1-N8R8     │ U1                 │ CONN-TH_ESP32-S3   │ C20541519   │ R186282     │
-├─────┼─────┼─────────────────────────────┼────────────────────┼────────────────────┼─────────────┼─────────────┤
-│ 12  │ 1   │ nRF24L01+PA+LNA Module      │ U2                 │ COMM-TH_NRF24L01   │ C9900187674 │ 18826       │
-├─────┼─────┼─────────────────────────────┼────────────────────┼────────────────────┼─────────────┼─────────────┤
-│ 13  │ 1   │ NEO-6M-0-001 GPS Module     │ U3                 │ HDR-TH_4P-P2.54    │ -           │ 11782       │
-├─────┼─────┼─────────────────────────────┼────────────────────┼────────────────────┼─────────────┼─────────────┤
-│ 14  │ 1   │ PN532 NFC Module (4-Pin)    │ U4                 │ HDR-TH_1X4P        │ C9900236824 │ 699611      │
-├─────┼─────┼─────────────────────────────┼────────────────────┼────────────────────┼─────────────┼─────────────┤
-│ 15  │ 1   │ KY-022 IR Receiver Module   │ U5                 │ HDR-M-2.54_1X3     │ -           │ 44258       │
-└─────┴─────┴─────────────────────────────┴────────────────────┴────────────────────┴─────────────┴─────────────┘
-```
-
-### Component Sourcing Links (Robu.in)
-* **Item 1 & 3 (`C1`, `C4`):** [100nF 1206 SMD Ceramic Capacitor (SKU: 596586)](https://robu.in)
-* **Item 2 (`C2`, `C3`):** [10uF 50V 1206 SMD Capacitor (SKU: 1090076)](https://robu.in)
-* **Item 4 (`CC1`):** [EBYTE E07-M1101D-SMA CC1101 433MHz Module (SKU: R207795)](https://robu.in)
-* **Item 5 (`D1`):** 38kHz IR Transmitter Sensor Module (SKU: 766353)
-* **Item 6 (`DIS1`):** [2.54mm 1x40 Pin Female Single Row Header Strip (SKU: 555698)](https://robu.in)
-* **Item 7 (`J5V`, `JBAT`):** [1x40 Pin 2.54mm Male Berg Strip Connector (SKU: 470829)](https://robu.in)
-* **Item 8 (`P1`):** [Micro SD Card Reader Module (SKU: 11566)](https://robu.in)
-* **Item 9 (`R1`–`R5`):** [10kΩ 1/4W 1206 SMD Resistor (SKU: 662903)](https://robu.in)
-* **Item 10 (`SW1`–`SW5`):** [6x6x5mm Tactile Push Button Switch (SKU: 615295)](https://robu.in)
-* **Item 11 (`U1`):** [Espressif ESP32-S3-DevKitC-1-N8R8 Development Board (SKU: R186282)](https://robu.in)
-* **Item 12 (`U2`):** [2.4GHz NRF24L01+PA+LNA SMA Wireless Transceiver (SKU: 18826)](https://robu.in)
-* **Item 13 (`U3`):** [NEO-6M GPS Module with EEPROM (SKU: 11782)](https://robu.in)
-* **Item 14 (`U4`):** [PN532 NFC RFID Reader Writer Module V3 (SKU: 699611)](https://robu.in)
-* **Item 15 (`U5`):** [Infrared IR Receiver Module (SKU: 44258)](https://robu.in)
-* 
 
 
-
+| Designator | Qty | Component / Module | Part Number / Value | Vendor | Unit Price (USD) | Total (USD) |
+| :--- | :---: | :--- | :--- | :--- | :---: | :---: |
+| `U1` | 1 | ESP32-S3 Dev Board + Headers | `ESP32-S3-DEVKITC-1-N8R8` | Robu.in | $20.91 | $20.91 |
+| `DIS1` | 1 | 1.47" SPI TFT Display + Header | `ST7789 172x320` | Robu.in | $13.52 | $13.52 |
+| `U3` | 1 | NEO-6M GPS Module + Header | `GY-NEO6MV2` | Robu.in | $3.13 | $3.13 |
+| `U4` | 1 | PN532 V3 NFC RFID Module + Header | `PN532 I2C` | Robu.in | $3.02 | $3.02 |
+| `CC1` | 1 | CC1101 Sub-GHz RF Module + Header | `CC1101` | Robu.in | $2.70 | $2.70 |
+| `U2` | 1 | nRF24L01+PA+LNA 2.4GHz Module + Header | `nRF24L01+PA+LNA` | Robu.in | $1.73 | $1.73 |
+| `JBAT`, `J5V` | 1 | 5V 3A Type-C Charger & Boost Module + Headers | `IP5310 (R260420)` | Robu.in | $1.42 | $1.42 |
+| `P1` | 1 | Catalex MicroSD Card Adapter + Header | `MicroSD SPI` | Robu.in | $0.40 | $0.40 |
+| `D1` | 1 | 3-Pin IR Transmitter Module + Header | `KY-005` | Robu.in | $0.31 | $0.31 |
+| `U5` | 1 | KY-022 IR Receiver Module + Header | `KY-022` | Robu.in | $0.31 | $0.31 |
+| `C2`, `C3` | 2 | 10µF 1206 Bulk Capacitor | `CL31A106KBHNNNE` | Robu.in | $0.03 | $0.06 |
+| `R1`–`R5` | 5 | 10kΩ 1% 1206 Resistor | `1206W4F1002T5E` | Robu.in | $0.01 | $0.05 |
+| `SW1`–`SW5` | 5 | 6x6mm 4-Pin Tactile Push Button | `TS665CJ` | Robu.in | $0.01 | $0.05 |
+| `C1`, `C4` | 2 | 100nF 1206 Decoupling Capacitor | `TCC1206X7R104K500DT` | Robu.in | $0.01 | $0.02 |
+| — | 1 | Custom 2-Layer PCB Fabrication (5 pcs) | `FR-4 1.6mm` | JLCPCB | $2.00 | $2.00 |
+| — | 1 | International Shipping (JLCPCB) | `Global Standard` | JLCPCB | $8.00 | $8.00 |
+| **Total** | | | | | | **$57.63** |
 
 
 
